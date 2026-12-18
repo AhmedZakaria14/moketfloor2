@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://moketfloor.com/</loc><lastmod>2026-09-08</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://moketfloor.com/</loc><lastmod>2026-09-08</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://moketfloor.com/assets/images/catalog/office-carpet-tiles-50x50-076.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/office-carpet-tiles-50x50-001.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/modern-home-rug-101.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/belgian-leoline-vinyl-024.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/artificial-grass-015.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/office-carpet-tiles-50x50-003.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/antibacterial-facility-vinyl-133.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/mosque-prayer-carpet-052.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/mosque-prayer-carpet-053.webp</image:loc></image:image>
+<image:image><image:loc>https://moketfloor.com/assets/images/catalog/wall-to-wall-carpet-roll-121.webp</image:loc></image:image></url>
   <url><loc>https://moketfloor.com/sjad-alsjad/</loc><lastmod>2026-09-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://moketfloor.com/mfrwshat/</loc><lastmod>2026-09-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://moketfloor.com/mwkyt/</loc><lastmod>2026-09-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
